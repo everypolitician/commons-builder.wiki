@@ -1,6 +1,6 @@
 * Shapefile projection - should be `WGS 84`
 * Shapefile encoding - should be `utf-8`
 * Check copyright file
-* Check number of rows in attribute table 
+* Check number of rows in attribute table matches row number in `csv`file
 * Check `MS_FB` and `MS_FB_PARE` exist and are populated
 * Check source of abbreviations in them 
