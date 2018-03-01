@@ -1,3 +1,4 @@
+* Check the shapefile looks sane in QGIS
 * Shapefile projection - should be `WGS 84`
 * Shapefile encoding - should be `utf-8`
 * Check copyright file
