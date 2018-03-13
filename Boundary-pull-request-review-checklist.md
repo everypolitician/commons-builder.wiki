@@ -7,3 +7,4 @@
 * Check source of abbreviations in them 
 * Are the `MS_FB_ID` values all unique?
 * Does it make sense to treat the national constituencies as children of the FLACS in terms of the elements of the `MS_FB_ID`?
+* Are `MS_FB_ID` and `MS_FB_PARE` all ascii 7-bit? 
