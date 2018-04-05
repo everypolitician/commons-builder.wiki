@@ -8,4 +8,5 @@
 * Are the `MS_FB` values all unique?
 * Does it make sense to treat the national constituencies as children of the FLACS in terms of the elements of the `MS_FB_ID`?
 * Are `MS_FB` and `MS_FB_PARE` all ascii 7-bit? 
+* Are `MS_FB` and `MS_FB_PARE` all lowercase and have spaces been replaced with hyphens?
 * Are the header names `WIKIDATA`, `MS_FB` and `MS_FB_PARE` capitalized?
