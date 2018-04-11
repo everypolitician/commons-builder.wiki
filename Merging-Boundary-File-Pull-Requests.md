@@ -11,7 +11,9 @@ This process is designed to make it easier to separate out issues that relate to
 3. Assuming the build went without issue push to master
    * `(master)$ git push origin master`
 4. Rebase your feature branch on master
+   * `(feature)$ git checkout feature`
    * `(feature)$ git rebase master`
 5. Refresh the data from wikidata on your branch
-   * `
+   * `(feature)$ bundle exec build update`
+   * `(feature)$ git commit -m “Refresh data: [whatever you’re adding in your branch]”`
 
