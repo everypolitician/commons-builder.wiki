@@ -15,5 +15,7 @@ This process is designed to make it easier to separate out issues that relate to
    * `(feature)$ git rebase master`
 5. Refresh the data from wikidata on your branch
    * `(feature)$ bundle exec build update`
+   There may be no change, but if there is:
+   * `(feature)$ git add .`
    * `(feature)$ git commit -m “Refresh data: [whatever you’re adding in your branch]”`
 
