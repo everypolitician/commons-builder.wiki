@@ -41,7 +41,7 @@ There may be no change, but if there is:
 ```
 (feature)$ bundle exec build build | tee build_output.txt
 (feature)$ git add .
-(feature)$ commit -m “Rebuild data: [whatever you’re adding in your branch]”
+(feature)$ git commit -m "Rebuild data: [whatever you’re adding in your branch]"
 ```
 (again, include build_output.txt) 
 There should be something to commit, because at a minimum a new area should be pulled through into a JSON file.
