@@ -46,7 +46,7 @@ There may be no change, but if there is:
 **7.** Merge your branch to master and push
 ```
 (master)$ git merge feature
-(master)$ git push origin feature
+(master)$ git push origin master
 ```
 
 
