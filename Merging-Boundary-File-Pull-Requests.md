@@ -38,11 +38,15 @@ There may be no change, but if there is:
 
 **6.** Rebuild from the updated data on your branch
 ```
-bundle exec build build | tee build_output.txt
-commit -m “Rebuild data: [whatever you’re adding in your branch]”
+(feature)$ bundle exec build build | tee build_output.txt
+(feature)$ commit -m “Rebuild data: [whatever you’re adding in your branch]”
 ```
 (again, include build_output.txt)
 
 **7.** Merge your branch to master and push
+```
+(master)$ git merge feature
+(master)$ git push origin feature
+```
 
 
