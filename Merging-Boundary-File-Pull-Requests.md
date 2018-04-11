@@ -10,7 +10,9 @@ This process is designed to make it easier to separate out issues that relate to
    * `(master)$ commit -m “Rebuild data: Update from wikidata”`
 (include the updated build_output.txt in this commit) so we can see changed warnings
 3. Assuming the build went without issue push to master
-   * `(master)$ git push origin master`
+        ```
+        (master)$ git push origin master`
+        ```
 4. Rebase your feature branch on master
    * `(feature)$ git checkout feature`
    * `(feature)$ git rebase master`
