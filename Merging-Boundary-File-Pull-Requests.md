@@ -8,6 +8,7 @@ This process is designed to make it easier to separate out issues that relate to
    * `(master)$ bundle exec build build | tee build_output.txt`
    * `(master)$ git add .`
    * `(master)$ commit -m “Rebuild data: Update from wikidata”`
+(include the updated build_output.txt in this commit) so we can see changed warnings
 3. Assuming the build went without issue push to master
    * `(master)$ git push origin master`
 4. Rebase your feature branch on master
@@ -16,7 +17,11 @@ This process is designed to make it easier to separate out issues that relate to
 5. Refresh the data from wikidata on your branch
    * `(feature)$ bundle exec build update`
 
-    There may be no change, but if there is:
+     There may be no change, but if there is:
    * `(feature)$ git add .`
    * `(feature)$ git commit -m “Refresh data: [whatever you’re adding in your branch]”`
+6. Rebuild from the updated data on your branch
+`bundle exec build build | tee build_output.txt`
+`commit -m “Rebuild data: [whatever you’re adding in your branch]” 
+(again, include build_output.txt)
 
