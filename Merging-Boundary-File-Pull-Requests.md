@@ -2,5 +2,9 @@ This process is designed to make it easier to separate out issues that relate to
 
 1. Refresh the data from wikidata on master 
    * `bundle exec build update`
-   * `commit -m “Refresh data: Update from wikidata”`
-2. 
+   * `git add .`
+   * `git commit -m “Refresh data: Update from wikidata”`
+2. Rebuild from the updated data on master
+   * `bundle exec build build | tee build_output.txt`
+   * `git add .`
+   * `commit -m “Rebuild data: Update from wikidata”`
