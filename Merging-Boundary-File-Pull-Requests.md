@@ -40,9 +40,11 @@ There may be no change, but if there is:
 **6.** Rebuild from the updated data on your branch
 ```
 (feature)$ bundle exec build build | tee build_output.txt
+(feature)$ git add .
 (feature)$ commit -m “Rebuild data: [whatever you’re adding in your branch]”
 ```
-(again, include build_output.txt)
+(again, include build_output.txt) 
+There should be something to commit, because at a minimum a new area should be pulled through into a JSON file.
 
 **7.** Merge your branch to master and push
 ```
