@@ -25,6 +25,7 @@ This process is designed to make it easier to separate out issues that relate to
 (feature)$ git checkout feature
 (feature)$ git rebase master
 ```
+This will probably require resolving conflicts in index.json files. 
 
 **5.** Refresh the data from wikidata on your branch
 ```
