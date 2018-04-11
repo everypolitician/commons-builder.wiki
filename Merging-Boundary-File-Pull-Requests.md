@@ -1,7 +1,7 @@
 This process is designed to make it easier to separate out issues that relate to the underlying data changing (i.e. edits to wikidata) from incorrect id's in the various `index.json` files. These steps will isolate the changes in the data JSON files to those changes which result from the new boundary files and metadata.
 
 1. Refresh the data from wikidata on master 
-   * `(master)$ bundle exec build update`
+   > `(master)$ bundle exec build update`
    * `(master)$ git add .`
    * `(master)$ git commit -m “Refresh data: Update from wikidata”`
 2. Rebuild from the updated data on master
@@ -11,6 +11,7 @@ This process is designed to make it easier to separate out issues that relate to
 3. Assuming the build went without issue push to master
    * `(master)$ git push origin master`
 4. Rebase your feature branch on master
-   * `(feature)$ git rebase master
+   * `(feature)$ git rebase master`
 5. Refresh the data from wikidata on your branch
+   * `
 
