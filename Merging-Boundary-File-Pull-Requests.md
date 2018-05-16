@@ -17,7 +17,7 @@ This process is designed to make it easier to separate out issues that relate to
 
 **3.** Assuming the build went without issue push to master
 ```
-(master)$ git push origin master`
+(master)$ git push origin master
 ```
 
 **4.** Rebase your feature branch on master
