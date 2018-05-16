@@ -4,14 +4,14 @@ This process is designed to make it easier to separate out issues that relate to
 ```
 (master)$ bundle exec build update
 (master)$ git add .
-(master)$ git commit -m “Refresh data: Update from wikidata”
+(master)$ git commit -m "Refresh data: Update from wikidata"
 ```
 
 **2.** Rebuild from the updated data on master
 ```
 (master)$ bundle exec build build | tee build_output.txt
 (master)$ git add .
-(master)$ commit -m “Rebuild data: Update from wikidata”
+(master)$ commit -m "Rebuild data: Update from wikidata"
 ```
 (include the updated build_output.txt in this commit) so we can see changed warnings
 
@@ -34,7 +34,7 @@ This will probably require resolving conflicts in index.json files.
 There may be no change, but if there is:
 ```
 (feature)$ git add .
-(feature)$ git commit -m “Refresh data: [whatever you’re adding in your branch]”
+(feature)$ git commit -m "Refresh data: [whatever you’re adding in your branch]"
 ```
 
 **6.** Rebuild from the updated data on your branch
