@@ -11,7 +11,7 @@ This process is designed to make it easier to separate out issues that relate to
 ```
 (master)$ bundle exec build build | tee build_output.txt
 (master)$ git add .
-(master)$ commit -m "Rebuild data: Update from wikidata"
+(master)$ git commit -m "Rebuild data: Update from wikidata"
 ```
 (include the updated build_output.txt in this commit) so we can see changed warnings
 
