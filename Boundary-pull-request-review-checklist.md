@@ -6,7 +6,7 @@
 * Check `MS_FB` and `MS_FB_PARE` and `WIKIDATA` exist and are populated (`WIKIDATA` only needs to appear in the `csv` file
 * Check source of abbreviations in them 
 * Are the `MS_FB` values all unique?
-* Does it make sense to treat the national constituencies as children of the FLACS in terms of the elements of the `MS_FB_ID`?
+* Does it make sense to treat the national constituencies as children of the FLACS in terms of the elements of the `MS_FB` ID?
 * Are `MS_FB` and `MS_FB_PARE` all ascii 7-bit? 
 * Are `MS_FB` and `MS_FB_PARE` all lowercase and have spaces been replaced with hyphens?
 * Are the header names `WIKIDATA`, `MS_FB` and `MS_FB_PARE` capitalized?
