@@ -1,4 +1,4 @@
-* Check the shapefile looks sane in QGIS
+* Check the shapefile looks sane in [QGIS](https://qgis.org).
 * Shapefile projection - should be `WGS 84`
 * Shapefile encoding - should be `utf-8`
 * Check copyright file - it should specify where the file was obtained and what the license attached to it there was. There should be a copyright file for every subdirectory of the boundaries directory that has a shapefile (not needed if there's only a CSV)
