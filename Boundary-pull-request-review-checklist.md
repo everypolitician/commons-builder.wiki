@@ -1,3 +1,5 @@
+If you want to be guided through this checklist in more detail, [use this playbook](https://app.process.st/templates/Boundary-Data-PR-Review-Checklist-sieuWFcTr4gxkqdFEzpJxA/checklists/run).
+
 * Check the shapefile looks sane in [QGIS](https://qgis.org).
 * Shapefile projection - should be `WGS 84`
 * Shapefile encoding - should be `utf-8`
